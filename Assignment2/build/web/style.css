@@ -1,0 +1,72 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Nov 22, 2025, 9:04:42 PM
+    Author     : pieka
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+
+* { 
+    box-sizing: border-box; 
+    font-family: 'Montserrat', sans-serif; 
+  }
+  
+body { 
+    background: #212326; 
+    color: #ffffff; 
+    margin: 0; 
+    padding: 40px;
+}
+
+.container { 
+    max-width: 95%; 
+    margin: 0 auto; 
+    background: #2A2C30; 
+    padding: 40px; 
+    border-radius: 12px; 
+    box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+
+h1 { 
+    margin-top: 0; 
+    text-align: center; 
+    font-size: 28px; 
+    color: #ffffff; 
+}
+
+label { 
+    display: block; 
+    margin: 12px 0; 
+}
+
+input[type="text"], input[type="email"], textarea {
+  width: 100%; 
+  padding: 10px; 
+  border-radius: 6px; 
+  border: 1px solid rgba(255,255,255,0.15); 
+  background: rgba(255,255,255,0.05); 
+  color: #ffffff;
+}
+
+button {
+  width: 100%;
+  display: block; 
+  margin: 18px auto 0; 
+  padding: 10px 20px; 
+  border-radius: 8px; 
+  border: none; 
+  cursor: pointer;
+  background: linear-gradient(90deg,#ff6faf,#ff85c1); 
+  color: #212326; 
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+button:hover { 
+    transform: translateY(-2px); 
+    box-shadow: 0 8px 20px rgba(255,111,175,0.3); 
+}

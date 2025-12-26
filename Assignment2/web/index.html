@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Personal Profile Form</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <main class="container">
+    <h1>Personal Profile</h1>
+    <form action="ProfileServlet" method="POST">
+      <label>Name
+        <input type="text" name="name" required>
+      </label>
+
+      <label>Student ID
+        <input type="text" name="studentId" required>
+      </label>
+
+      <label>Program
+        <input type="text" name="program" required>
+      </label>
+
+      <label>Email
+        <input type="email" name="email" required>
+      </label>
+
+      <label>Hobbies
+        <input type="text" name="hobbies" placeholder="comma separated">
+      </label>
+
+      <label>Short Self-Introduction
+        <textarea name="intro" rows="5" maxlength="500"></textarea>
+      </label>
+
+      <button type="submit">Submit</button>
+      <div style="text-align: center; margin-top: 20px;">
+    <a href="viewProfiles.jsp" style="color: #ff85c1;">View All Profiles</a>
+</div>
+    </form>
+  </main>
+</body>
